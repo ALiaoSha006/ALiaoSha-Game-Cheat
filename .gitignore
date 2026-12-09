@@ -1,0 +1,17 @@
+# Python 缓存（不用上传）
+__pycache__/
+*.py[cod]
+
+# PyInstaller 打包临时文件（不用上传）
+build/
+dist/
+*.spec
+
+# 构建产物：避免打包后的 exe/dll 被误提交（GPL 授权风险）
+*.exe
+*.dll
+*.e01
+
+# 系统自动生成的文件
+Thumbs.db
+.DS_Store

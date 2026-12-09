@@ -1,0 +1,7 @@
+{
+  "interval": 120,
+  "always_on_top": true,
+  "show_background": false,
+  "accent": "",
+  "_hint": "界面固定为浅色；留空 accent 即自动取 logo.png 的主色。"
+}
